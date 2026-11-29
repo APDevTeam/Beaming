@@ -18,7 +18,7 @@ dependencies {
     api("org.jetbrains:annotations-java5:24.1.0")
     compileOnly("io.papermc.paper:paper-api:1.20.6-R0.1-SNAPSHOT")
     compileOnly("net.countercraft:movecraft:+")
-    compileOnly("net.essentialsx:EssentialsX:2.20.1")
+    compileOnly("net.essentialsx:EssentialsX:2.21.2")
 }
 
 group = "net.TylerS1066.Beaming"
